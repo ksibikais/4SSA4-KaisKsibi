@@ -7,7 +7,7 @@ pipeline {
     }
 
     environment {
-        IMAGE_NAME = 'autoloc'
+        IMAGE_NAME = 'ksibikais-4ssa4-autoloc'
         IMAGE_TAG  = "${env.BUILD_NUMBER}"
     }
 
